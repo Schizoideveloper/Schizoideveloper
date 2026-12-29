@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 252" width="900" height="252" fill="none" role="img" aria-label="Schizoidev — Full-Stack and Game Developer">
+  <defs>
+    <linearGradient id="bg-light" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f8f8fa"/>
+    </linearGradient>
+    <linearGradient id="top-sheen-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#09090b" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#09090b" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#09090b" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="scan-pulse-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#09090b" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#09090b" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#09090b" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="wordmark-sheen-light" x1="-1" y1="0" x2="0" y2="0">
+      <stop offset="0%" stop-color="#09090b"/>
+      <stop offset="44%" stop-color="#09090b"/>
+      <stop offset="50%" stop-color="#52525b"/>
+      <stop offset="56%" stop-color="#09090b"/>
+      <stop offset="100%" stop-color="#09090b"/>
+      <animate attributeName="x1" values="-1;2" dur="6.5s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0;3" dur="6.5s" repeatCount="indefinite"/>
+    </linearGradient>
+    <pattern id="grid-dots-light" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="0.85" fill="#a1a1aa" opacity="0.34"/>
+    </pattern>
+    <radialGradient id="dot-fade-light" cx="50%" cy="50%" r="58%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.14"/>
+      <stop offset="68%" stop-color="#ffffff" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="1"/>
+    </radialGradient>
+    <mask id="dot-mask-light">
+      <rect x="2" y="2" width="896" height="248" rx="13" fill="url(#dot-fade-light)"/>
+    </mask>
+    <clipPath id="rule-clip-light">
+      <rect x="44" y="194" width="812" height="4"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    @keyframes beacon {
+      0%   { r: 3.2; opacity: 0.85; }
+      70%  { r: 9.5; opacity: 0; }
+      100% { r: 9.5; opacity: 0; }
+    }
+    @keyframes markGlow {
+      0%, 100% { opacity: 0.88; }
+      50%      { opacity: 1; }
+    }
+    .beacon-ring { animation: beacon 2.8s cubic-bezier(0.16, 1, 0.3, 1) infinite; }
+    .mark-stroke { animation: markGlow 4s ease-in-out infinite; }
+  </style>
+
+  <!-- Card frame -->
+  <rect x="1" y="1" width="898" height="250" rx="14" fill="url(#bg-light)" stroke="#e4e4e7" stroke-width="1"/>
+  <rect x="2" y="2" width="896" height="248" rx="13" fill="url(#grid-dots-light)" mask="url(#dot-mask-light)"/>
+  <line x1="110" y1="1.5" x2="790" y2="1.5" stroke="url(#top-sheen-light)" stroke-width="1"/>
+
+  <!-- Precision corner registration marks -->
+  <g stroke="#a1a1aa" stroke-width="1" opacity="0.85">
+    <path d="M18 22h8M22 18v8"/>
+    <path d="M874 22h8M878 18v8"/>
+    <path d="M18 230h8M22 226v8"/>
+    <path d="M874 230h8M878 226v8"/>
+  </g>
+
+  <!-- Top telemetry header -->
+  <g>
+    <circle cx="50" cy="40" r="3.2" fill="#09090b"/>
+    <circle cx="50" cy="40" r="3.2" stroke="#09090b" stroke-width="1" fill="none" class="beacon-ring"/>
+    <text x="64" y="44" class="mono" font-size="11" letter-spacing="1.6" fill="#3f3f46">SCHIZOIDEV</text>
+    <text x="152" y="44" class="mono" font-size="11" fill="#a1a1aa">//</text>
+    <text x="172" y="44" class="mono" font-size="11" letter-spacing="1.4" fill="#71717a">TURKEY</text>
+    <text x="854" y="44" text-anchor="end" class="mono" font-size="11" letter-spacing="1.4" fill="#71717a">01 / FULL-STACK &amp; GAME DEV</text>
+    <line x1="44" y1="62" x2="856" y2="62" stroke="#e7e7eb" stroke-width="1"/>
+  </g>
+
+  <!-- Centerpiece: Geometric S-monolith emblem + Wordmark + Right metadata -->
+  <g>
+    <g transform="translate(46, 98)">
+      <rect x="0" y="0" width="60" height="60" rx="12" fill="#ffffff" stroke="#e4e4e7" stroke-width="1"/>
+      <path class="mark-stroke" d="M40 18H24L18 24V28L24 30H36L42 32V36L36 42H20" stroke="#09090b" stroke-width="2.4" stroke-linecap="square" stroke-linejoin="miter" fill="none"/>
+      <line x1="18" y1="42" x2="42" y2="18" stroke="#a1a1aa" stroke-width="0.9" stroke-dasharray="2 3" opacity="0.65"/>
+    </g>
+
+    <text x="128" y="131" class="sans" font-size="42" font-weight="700" letter-spacing="5.5" fill="url(#wordmark-sheen-light)">SCHIZOIDEV</text>
+
+    <text x="130" y="158" class="sans" font-size="14" font-weight="500" fill="#3f3f46">Full-Stack &amp; Game Developer</text>
+    <text x="326" y="158" class="mono" font-size="12" fill="#a1a1aa">|</text>
+    <text x="342" y="158" class="mono" font-size="12" letter-spacing="0.4" fill="#71717a">Web · FiveM · Roblox · CS2</text>
+
+    <g class="mono" font-size="10.5" letter-spacing="1.1">
+      <text x="644" y="114" fill="#a1a1aa">ORG</text>
+      <text x="854" y="114" text-anchor="end" fill="#3f3f46">MISA</text>
+      <text x="644" y="134" fill="#a1a1aa">HANDLE</text>
+      <text x="854" y="134" text-anchor="end" fill="#3f3f46">@SCHIZOIDEVELOPER</text>
+      <text x="644" y="154" fill="#a1a1aa">STATUS</text>
+      <text x="854" y="154" text-anchor="end" fill="#09090b">SHIPPING</text>
+    </g>
+  </g>
+
+  <!-- Animated hairline divider & footer -->
+  <g>
+    <line x1="44" y1="196" x2="856" y2="196" stroke="#e7e7eb" stroke-width="1"/>
+    <g clip-path="url(#rule-clip-light)">
+      <rect x="-140" y="195.2" width="160" height="1.6" fill="url(#scan-pulse-light)">
+        <animate attributeName="x" values="-160;900" dur="5.2s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <text x="46" y="224" class="mono" font-size="10.5" letter-spacing="1.2" fill="#71717a">SCHIZOIDEV.VERCEL.APP</text>
+    <text x="450" y="224" text-anchor="middle" class="mono" font-size="10" letter-spacing="2.2" fill="#a1a1aa">REACT · NEXT.JS · TS · LUA · C#</text>
+    <text x="854" y="224" text-anchor="end" class="mono" font-size="10.5" letter-spacing="1.2" fill="#71717a">EST. 2026</text>
+  </g>
+</svg>
