@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 88" width="900" height="88" fill="none" role="img" aria-label="Schizoidev animated monochrome footer">
+  <defs>
+    <linearGradient id="f-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#111115"/>
+      <stop offset="100%" stop-color="#070709"/>
+    </linearGradient>
+    <linearGradient id="f-fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#000000"/>
+      <stop offset="18%" stop-color="#ffffff"/>
+      <stop offset="82%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </linearGradient>
+    <mask id="f-mask">
+      <rect x="2" y="2" width="896" height="84" rx="12" fill="url(#f-fade)"/>
+    </mask>
+    <clipPath id="f-clip">
+      <rect x="2" y="2" width="896" height="84" rx="12"/>
+    </clipPath>
+    <linearGradient id="foot-s-c-top" x1="380" y1="32" x2="89" y2="250" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="46%" stop-color="#eceff5"/>
+      <stop offset="100%" stop-color="#b8c0cc"/>
+    </linearGradient>
+    <linearGradient id="foot-s-c-in" x1="380" y1="32" x2="180" y2="248" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#dce2eb"/>
+      <stop offset="52%" stop-color="#858e9e"/>
+      <stop offset="100%" stop-color="#505967"/>
+    </linearGradient>
+    <linearGradient id="foot-s-c-bot" x1="89" y1="250" x2="216" y2="336" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7c8696"/>
+      <stop offset="48%" stop-color="#5a6473"/>
+      <stop offset="100%" stop-color="#a4adbc"/>
+    </linearGradient>
+    <linearGradient id="foot-s-c-lip" x1="146" y1="247" x2="278" y2="270" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#cbd3df"/>
+      <stop offset="100%" stop-color="#f1f5fb"/>
+    </linearGradient>
+    <linearGradient id="foot-s-c-under" x1="216" y1="336" x2="278" y2="270" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#848d9c"/>
+      <stop offset="100%" stop-color="#c9d1dd"/>
+    </linearGradient>
+    <linearGradient id="foot-s-o-bot" x1="422" y1="262" x2="130" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2e3440"/>
+      <stop offset="50%" stop-color="#191d25"/>
+      <stop offset="100%" stop-color="#0d0f14"/>
+    </linearGradient>
+    <linearGradient id="foot-s-o-in" x1="366" y1="265" x2="130" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#697386"/>
+      <stop offset="55%" stop-color="#3b414f"/>
+      <stop offset="100%" stop-color="#1c2029"/>
+    </linearGradient>
+    <linearGradient id="foot-s-o-top" x1="296" y1="174" x2="422" y2="262" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#70798c"/>
+      <stop offset="52%" stop-color="#383e4b"/>
+      <stop offset="100%" stop-color="#20242d"/>
+    </linearGradient>
+    <linearGradient id="foot-s-o-left" x1="296" y1="174" x2="234" y2="242" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4e5666"/>
+      <stop offset="100%" stop-color="#21252e"/>
+    </linearGradient>
+    <linearGradient id="foot-s-o-lip" x1="234" y1="242" x2="366" y2="265" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#323845"/>
+      <stop offset="100%" stop-color="#14171f"/>
+    </linearGradient>
+    <linearGradient id="foot-s-glint" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.72"/>
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+      <animate attributeName="x1" values="-1.2;2.2" dur="4.6s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="-0.2;3.2" dur="4.6s" repeatCount="indefinite"/>
+      <animate attributeName="y1" values="-1.2;2.2" dur="4.6s" repeatCount="indefinite"/>
+      <animate attributeName="y2" values="-0.2;3.2" dur="4.6s" repeatCount="indefinite"/>
+    </linearGradient>
+    <clipPath id="foot-s-clip">
+      <polygon points="380,32 89,250 216,336 278,270 180,246"/>
+      <polygon points="130,480 422,262 296,174 234,242 332,266"/>
+    </clipPath>
+  </defs>
+
+  <style>.mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }</style>
+
+  <rect x="1" y="1" width="898" height="86" rx="14" fill="url(#f-bg)" stroke="#25252c" stroke-width="1"/>
+
+  <!-- Continuously flowing monochrome oscilloscope waves -->
+  <g clip-path="url(#f-clip)" mask="url(#f-mask)">
+    <path d="M0,44.0 L12,46.5 L24,48.8 L36,50.8 L48,52.4 L60,53.5 L72,54.0 L84,53.8 L96,53.0 L108,51.7 L120,49.9 L132,47.7 L144,45.3 L156,42.7 L168,40.3 L180,38.1 L192,36.3 L204,35.0 L216,34.2 L228,34.0 L240,34.5 L252,35.6 L264,37.2 L276,39.2 L288,41.5 L300,44.0 L312,46.5 L324,48.8 L336,50.8 L348,52.4 L360,53.5 L372,54.0 L384,53.8 L396,53.0 L408,51.7 L420,49.9 L432,47.7 L444,45.3 L456,42.7 L468,40.3 L480,38.1 L492,36.3 L504,35.0 L516,34.2 L528,34.0 L540,34.5 L552,35.6 L564,37.2 L576,39.2 L588,41.5 L600,44.0 L612,46.5 L624,48.8 L636,50.8 L648,52.4 L660,53.5 L672,54.0 L684,53.8 L696,53.0 L708,51.7 L720,49.9 L732,47.7 L744,45.3 L756,42.7 L768,40.3 L780,38.1 L792,36.3 L804,35.0 L816,34.2 L828,34.0 L840,34.5 L852,35.6 L864,37.2 L876,39.2 L888,41.5 L900,44.0 L912,46.5 L924,48.8 L936,50.8 L948,52.4 L960,53.5 L972,54.0 L984,53.8 L996,53.0 L1008,51.7 L1020,49.9 L1032,47.7 L1044,45.3 L1056,42.7 L1068,40.3 L1080,38.1 L1092,36.3 L1104,35.0 L1116,34.2 L1128,34.0 L1140,34.5 L1152,35.6 L1164,37.2 L1176,39.2 L1188,41.5 L1200,44.0" stroke="#383844" stroke-width="1.2" fill="none">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-300 0" dur="4.8s" repeatCount="indefinite"/>
+    </path>
+    <path d="M0,50.3 L12,49.8 L24,48.8 L36,47.6 L48,46.1 L60,44.6 L72,42.9 L84,41.4 L96,40.0 L108,38.8 L120,38.0 L132,37.6 L144,37.5 L156,37.9 L168,38.7 L180,39.7 L192,41.1 L204,42.6 L216,44.3 L228,45.9 L240,47.4 L252,48.6 L264,49.6 L276,50.3 L288,50.5 L300,50.3 L312,49.8 L324,48.8 L336,47.6 L348,46.1 L360,44.6 L372,42.9 L384,41.4 L396,40.0 L408,38.8 L420,38.0 L432,37.6 L444,37.5 L456,37.9 L468,38.7 L480,39.7 L492,41.1 L504,42.6 L516,44.3 L528,45.9 L540,47.4 L552,48.6 L564,49.6 L576,50.3 L588,50.5 L600,50.3 L612,49.8 L624,48.8 L636,47.6 L648,46.1 L660,44.6 L672,42.9 L684,41.4 L696,40.0 L708,38.8 L720,38.0 L732,37.6 L744,37.5 L756,37.9 L768,38.7 L780,39.7 L792,41.1 L804,42.6 L816,44.3 L828,45.9 L840,47.4 L852,48.6 L864,49.6 L876,50.3 L888,50.5 L900,50.3 L912,49.8 L924,48.8 L936,47.6 L948,46.1 L960,44.6 L972,42.9 L984,41.4 L996,40.0 L1008,38.8 L1020,38.0 L1032,37.6 L1044,37.5 L1056,37.9 L1068,38.7 L1080,39.7 L1092,41.1 L1104,42.6 L1116,44.3 L1128,45.9 L1140,47.4 L1152,48.6 L1164,49.6 L1176,50.3 L1188,50.5 L1200,50.3" stroke="#a1a1aa" stroke-opacity="0.35" stroke-width="1" fill="none">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-300 0" dur="7.2s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Centered obsidian pill with mini metallic S logo -->
+  <rect x="262" y="24" width="376" height="40" rx="20" fill="#0c0c10" stroke="#2c2c36" stroke-width="1"/>
+  <g transform="translate(279, 31) scale(0.05078125)">
+      <g stroke-linejoin="miter">
+        <polygon points="380,32 89,250 146,247" fill="url(#foot-s-c-top)"/>
+        <polygon points="380,32 146,247 180,246" fill="url(#foot-s-c-in)"/>
+        <polygon points="89,250 216,336 216,297 146,247" fill="url(#foot-s-c-bot)"/>
+        <polygon points="146,247 180,246 214,270 278,270 216,297" fill="url(#foot-s-c-lip)"/>
+        <polygon points="216,336 278,270 216,297" fill="url(#foot-s-c-under)"/>
+        <polyline points="380,32 146,247 216,297 278,270" stroke="#ffffff" stroke-opacity="0.95" stroke-width="2.8" fill="none"/>
+        <line x1="89" y1="250" x2="146" y2="247" stroke="#ffffff" stroke-opacity="0.75" stroke-width="2.2"/>
+        <line x1="216" y1="297" x2="216" y2="336" stroke="#e4eaf2" stroke-opacity="0.7" stroke-width="2.2"/>
+        <polyline points="380,32 89,250 216,336 278,270" stroke="#dce3ed" stroke-opacity="0.65" stroke-width="2" fill="none"/>
+      </g>
+      <g stroke-linejoin="miter">
+        <polygon points="130,480 422,262 366,265" fill="url(#foot-s-o-bot)"/>
+        <polygon points="130,480 366,265 332,266" fill="url(#foot-s-o-in)"/>
+        <polygon points="422,262 296,174 296,214 366,265" fill="url(#foot-s-o-top)"/>
+        <polygon points="296,174 234,242 296,214" fill="url(#foot-s-o-left)"/>
+        <polygon points="366,265 332,266 298,242 234,242 296,214" fill="url(#foot-s-o-lip)"/>
+        <polyline points="296,174 296,214 366,265 130,480" stroke="#9aa4b8" stroke-opacity="0.8" stroke-width="2.6" fill="none"/>
+        <line x1="366" y1="265" x2="422" y2="262" stroke="#8a94a8" stroke-opacity="0.7" stroke-width="2.2"/>
+        <polyline points="296,174 422,262 130,480" stroke="#7d8699" stroke-opacity="0.65" stroke-width="2" fill="none"/>
+        <polyline points="296,174 234,242 298,242 332,266" stroke="#6d768a" stroke-opacity="0.6" stroke-width="1.8" fill="none"/>
+      </g>
+  </g>
+  <text x="314" y="47.5" class="mono" font-size="10.5" letter-spacing="1.8" fill="#fafafa">SCHIZOIDEV</text>
+  <text x="415" y="47.5" class="mono" font-size="10.5" fill="#52525b">//</text>
+  <text x="436" y="47.5" class="mono" font-size="10" letter-spacing="1.5" fill="#787883">TURKEY  ·  ALWAYS SHIPPING</text>
+
+  <!-- Flanking status pings -->
+  <circle cx="34" cy="44" r="2.5" fill="#71717a">
+    <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="866" cy="44" r="2.5" fill="#71717a">
+    <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="1.2s" repeatCount="indefinite"/>
+  </circle>
+</svg>

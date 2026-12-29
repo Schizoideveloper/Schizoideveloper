@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 268" width="900" height="268" fill="none" role="img" aria-label="Schizoidev core engineering domains and live signal bus">
+  <defs>
+    <linearGradient id="a-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#111115"/>
+      <stop offset="100%" stop-color="#070709"/>
+    </linearGradient>
+    <linearGradient id="a-runner" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="a-packet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="a-card-clip">
+      <rect x="0" y="0" width="268" height="4" rx="11"/>
+    </clipPath>
+    <!-- Circuit bus traces from central hub to 3 domain modules -->
+    <path id="bus-left" d="M 378,45 L 162,45 L 162,98"/>
+    <path id="bus-mid" d="M 450,59 L 450,98"/>
+    <path id="bus-right" d="M 522,45 L 738,45 L 738,98"/>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+  </style>
+
+  <!-- Outer card frame -->
+  <rect x="1" y="1" width="898" height="266" rx="14" fill="url(#a-bg)" stroke="#25252c" stroke-width="1"/>
+
+  <!-- Section labels -->
+  <text x="28" y="32" class="mono" font-size="10.5" letter-spacing="1.6" fill="#787883">02 / ENGINEERING DOMAINS</text>
+  <text x="872" y="32" text-anchor="end" class="mono" font-size="10.5" letter-spacing="1.4" fill="#52525b">LIVE SIGNAL BUS</text>
+
+  <!-- Static circuit bus lines -->
+  <g stroke="#2a2a33" stroke-width="1.2" fill="none">
+    <use href="#bus-left"/>
+    <use href="#bus-mid"/>
+    <use href="#bus-right"/>
+  </g>
+  <!-- Junction nodes -->
+  <g fill="#52525b">
+    <circle cx="162" cy="45" r="2.2"/>
+    <circle cx="738" cy="45" r="2.2"/>
+    <circle cx="162" cy="98" r="2.8" fill="#a1a1aa"/>
+    <circle cx="450" cy="98" r="2.8" fill="#a1a1aa"/>
+    <circle cx="738" cy="98" r="2.8" fill="#a1a1aa"/>
+  </g>
+
+  <!-- Animated glowing data packets travelling along the 3 circuit paths (negative begin -> mid-flight at t=0) -->
+  <g>
+    <circle r="5.5" fill="url(#a-packet)">
+      <animateMotion dur="2.6s" begin="-0.7s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear">
+        <mpath href="#bus-left"/>
+      </animateMotion>
+    </circle>
+    <circle r="2.2" fill="#ffffff">
+      <animateMotion dur="2.6s" begin="-0.7s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear">
+        <mpath href="#bus-left"/>
+      </animateMotion>
+    </circle>
+
+    <circle r="5.5" fill="url(#a-packet)">
+      <animateMotion dur="2.0s" begin="-1.1s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear">
+        <mpath href="#bus-mid"/>
+      </animateMotion>
+    </circle>
+    <circle r="2.2" fill="#ffffff">
+      <animateMotion dur="2.0s" begin="-1.1s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear">
+        <mpath href="#bus-mid"/>
+      </animateMotion>
+    </circle>
+
+    <circle r="5.5" fill="url(#a-packet)">
+      <animateMotion dur="2.6s" begin="-1.6s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear">
+        <mpath href="#bus-right"/>
+      </animateMotion>
+    </circle>
+    <circle r="2.2" fill="#ffffff">
+      <animateMotion dur="2.6s" begin="-1.6s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear">
+        <mpath href="#bus-right"/>
+      </animateMotion>
+    </circle>
+  </g>
+
+  <!-- Central CORE hub pill -->
+  <g>
+    <rect x="378" y="31" width="144" height="28" rx="14" fill="#14141a" stroke="#363642" stroke-width="1"/>
+    <circle cx="396" cy="45" r="2.8" fill="#fafafa">
+      <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="457" y="48.5" text-anchor="middle" class="mono" font-size="10.2" letter-spacing="1.6" fill="#fafafa">CORE // ROUTER</text>
+  </g>
+
+  <!-- 3 Domain Module Cards -->
+  <g transform="translate(28, 98)">
+    <rect x="0" y="0" width="268" height="146" rx="11" fill="#0e0e12" stroke="#25252c" stroke-width="1"/>
+    <!-- Animated top edge sheen -->
+    <g clip-path="url(#a-card-clip)">
+      <rect x="-110" y="0" width="110" height="1.6" fill="url(#a-runner)">
+        <animate attributeName="x" values="-110;290" dur="5.2s" begin="0.0s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <!-- Header row -->
+    <g transform="translate(18, 18)" stroke="#a1a1aa" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <rect x="1" y="2" width="14" height="11" rx="2"/><line x1="1" y1="5.5" x2="15" y2="5.5"/><circle cx="3.8" cy="3.8" r="0.6" fill="#a1a1aa"/><circle cx="6" cy="3.8" r="0.6" fill="#a1a1aa"/>
+    </g>
+    <text x="44" y="30" class="mono" font-size="10.5" letter-spacing="1.4" fill="#fafafa">01 / WEB &amp; FULL-STACK</text>
+    <circle cx="248" cy="26" r="2.6" fill="#fafafa">
+      <animate attributeName="opacity" values="1;0.2;1" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <line x1="18" y1="45" x2="250" y2="45" stroke="#1c1c22" stroke-width="1"/>
+    <!-- Stack subhead -->
+    <text x="18" y="66" class="mono" font-size="10.2" fill="#b4b4be">React · Next.js · TypeScript · Node.js</text>
+    <!-- Description -->
+    <text x="18" y="90" class="sans" font-size="12" fill="#787883">Modern SSR interfaces, design systems,</text>
+    <text x="18" y="108" class="sans" font-size="12" fill="#787883">real-time APIs &amp; Vercel edge deploys.</text>
+    <!-- Bottom micro telemetry rail -->
+    <line x1="18" y1="122" x2="250" y2="122" stroke="#1c1c22" stroke-width="1"/>
+    <text x="18" y="137" class="mono" font-size="9.2" letter-spacing="1.3" fill="#52525b">MODE // ACTIVE</text>
+    <text x="250" y="137" text-anchor="end" class="mono" font-size="9.2" letter-spacing="1.2" fill="#787883">EDGE READY</text>
+  </g>
+  <g transform="translate(316, 98)">
+    <rect x="0" y="0" width="268" height="146" rx="11" fill="#0e0e12" stroke="#25252c" stroke-width="1"/>
+    <!-- Animated top edge sheen -->
+    <g clip-path="url(#a-card-clip)">
+      <rect x="-110" y="0" width="110" height="1.6" fill="url(#a-runner)">
+        <animate attributeName="x" values="-110;290" dur="5.2s" begin="-1.7s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <!-- Header row -->
+    <g transform="translate(18, 18)" stroke="#a1a1aa" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <polygon points="8,1 15,5 15,11 8,15 1,11 1,5"/><polyline points="1,5 8,9 15,5"/><line x1="8" y1="9" x2="8" y2="15"/>
+    </g>
+    <text x="44" y="30" class="mono" font-size="10.5" letter-spacing="1.4" fill="#fafafa">02 / GAME SYSTEMS</text>
+    <circle cx="248" cy="26" r="2.6" fill="#fafafa">
+      <animate attributeName="opacity" values="1;0.2;1" dur="2.9s" repeatCount="indefinite"/>
+    </circle>
+    <line x1="18" y1="45" x2="250" y2="45" stroke="#1c1c22" stroke-width="1"/>
+    <!-- Stack subhead -->
+    <text x="18" y="66" class="mono" font-size="10.2" fill="#b4b4be">FiveM (Lua) · Roblox (Luau) · CS2 (C#)</text>
+    <!-- Description -->
+    <text x="18" y="90" class="sans" font-size="12" fill="#787883">Custom server frameworks, zone engines,</text>
+    <text x="18" y="108" class="sans" font-size="12" fill="#787883">gameplay mechanics &amp; low-latency sync.</text>
+    <!-- Bottom micro telemetry rail -->
+    <line x1="18" y1="122" x2="250" y2="122" stroke="#1c1c22" stroke-width="1"/>
+    <text x="18" y="137" class="mono" font-size="9.2" letter-spacing="1.3" fill="#52525b">MODE // ACTIVE</text>
+    <text x="250" y="137" text-anchor="end" class="mono" font-size="9.2" letter-spacing="1.2" fill="#787883">60HZ TICK</text>
+  </g>
+  <g transform="translate(604, 98)">
+    <rect x="0" y="0" width="268" height="146" rx="11" fill="#0e0e12" stroke="#25252c" stroke-width="1"/>
+    <!-- Animated top edge sheen -->
+    <g clip-path="url(#a-card-clip)">
+      <rect x="-110" y="0" width="110" height="1.6" fill="url(#a-runner)">
+        <animate attributeName="x" values="-110;290" dur="5.2s" begin="-3.4s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <!-- Header row -->
+    <g transform="translate(18, 18)" stroke="#a1a1aa" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <polyline points="3,5 7,8.5 3,12"/><line x1="8.5" y1="12" x2="14" y2="12"/><rect x="1" y="2" width="14" height="12" rx="2"/>
+    </g>
+    <text x="44" y="30" class="mono" font-size="10.5" letter-spacing="1.4" fill="#fafafa">03 / SYSTEMS &amp; TOOLING</text>
+    <circle cx="248" cy="26" r="2.6" fill="#fafafa">
+      <animate attributeName="opacity" values="1;0.2;1" dur="3.3s" repeatCount="indefinite"/>
+    </circle>
+    <line x1="18" y1="45" x2="250" y2="45" stroke="#1c1c22" stroke-width="1"/>
+    <!-- Stack subhead -->
+    <text x="18" y="66" class="mono" font-size="10.2" fill="#b4b4be">C / C++ · Rust · Python · Linux</text>
+    <!-- Description -->
+    <text x="18" y="90" class="sans" font-size="12" fill="#787883">Native binaries, automation pipelines,</text>
+    <text x="18" y="108" class="sans" font-size="12" fill="#787883">CLI utilities &amp; performance tooling.</text>
+    <!-- Bottom micro telemetry rail -->
+    <line x1="18" y1="122" x2="250" y2="122" stroke="#1c1c22" stroke-width="1"/>
+    <text x="18" y="137" class="mono" font-size="9.2" letter-spacing="1.3" fill="#52525b">MODE // ACTIVE</text>
+    <text x="250" y="137" text-anchor="end" class="mono" font-size="9.2" letter-spacing="1.2" fill="#787883">ZERO OVERHEAD</text>
+  </g>
+</svg>
